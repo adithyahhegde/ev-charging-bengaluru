@@ -1,112 +1,99 @@
-# Research scope decision: Karnataka statewide
+# Research scope decision: highway EV charging in Karnataka
 
 **Decision date:** 16 December 2026  
-**Status:** Recommended primary scope; final research title and analytical design remain provisional pending Batch 4–6.
+**Status:** Working scope selected; corridor sample and final title remain subject to raw-data validation and literature review.
 
-## 1. Recommendation
+## 1. Working scope
 
-Expand the primary geography from Greater Bengaluru to Karnataka statewide. Retain Greater Bengaluru as one important urban sub-case, and analyse intercity highway corridors as a distinct network-planning layer.
+Study the **spatial coverage, road-network accessibility and priority gaps in public EV fast-charging infrastructure along selected major highway corridors within Karnataka**.
 
-The project should not become one undifferentiated map or one district-level regression. It should explicitly distinguish:
-1. Statewide spatial distribution and district/RTO-level EV adoption.
-2. Urban charging accessibility in selected major cities, with Greater Bengaluru as the most detailed city sub-case if its boundary data validate.
-3. Intercity corridor connectivity and candidate fast-charging gaps along routes connecting major cities.
+The main unit of analysis is a highway segment / candidate charging location, not an entire district or the state-wide urban charging market.
 
-## 2. Why Karnataka is more defensible than Bengaluru alone
+Candidate corridors to screen:
+- Karnataka section of Bengaluru–Pune (NH-48).
+- Karnataka section of Bengaluru–Hyderabad (NH-44).
+- Bengaluru–Mysuru (NH-275).
+- Karnataka section of Bengaluru–Chennai Expressway.
 
-### Official registration evidence
+These are candidate routes, not a predetermined final sample. Retain corridors only where the Karnataka route segment, station inventory and road network can be mapped reliably. The 2 December 2025 Ministry of Heavy Industries response provides location-wise OMC charging-station information for four Bengaluru-linked corridors and reports 149 installed and 87 commissioned OMC stations across them. This is not a complete count of public/private charging sites, and “installed” must not be equated with operational. Source: https://www.pib.gov.in/PressReleasePage.aspx?PRID=2197548
 
-The Ministry of Road Transport and Highways, in Lok Sabha Starred Question No. 68 answered on 4 December 2025, provided year-wise EV registrations for Karnataka and Bengaluru district:
+## 2. Decision problem
 
-| Year | Karnataka | Bengaluru district |
-|---|---:|---:|
-| 2023 | 152,313 | 91,128 |
-| 2024 | 177,646 | 100,150 |
-| 2025 to 27 November | 169,704 | 91,693 |
+Where are the largest public fast-charging coverage gaps on selected Karnataka highway segments, and which candidate locations would improve corridor accessibility under transparent distance, charger-compatibility and vehicle-range assumptions?
 
-For 2025 to 27 November, the Bengaluru-district figure is approximately 54% of the statewide figure. The remaining registrations are outside Bengaluru district. Bengaluru district is not identical to Greater Bengaluru, and registration does not directly identify active vehicles, public-charging users or vehicle travel patterns.
+The intended output is a defensible spatial shortlist of underserved segments and candidate zones for further investigation. Without compatible traffic and OD data, do not claim to forecast actual charging demand or produce a traffic-demand-optimised investment plan.
 
-Official source: https://sansad.in/getFile/loksabhaquestions/annex/186/AS68_pClC3j.pdf?source=pqals#page=2
+## 3. Policy motivation
 
-### State policy creates a corridor-planning problem
+The Karnataka Clean Mobility Policy 2025–30 states that fast-charging or battery-swapping infrastructure is to be provided every 50 km on highways between prominent cities, with Bengaluru–Pune and Bengaluru–Mysuru given as examples. Treat this as a policy intention / comparison benchmark, not proof of delivery or a guaranteed engineering spacing requirement.
 
-The Karnataka Clean Mobility Policy 2025–30 (Government Order CI 117 SPI 2024(e), 11 February 2025; Karnataka Gazette 12 February 2025) names BESCOM as State Nodal Agency and states that fast charging/battery-swapping infrastructure is to be provided every 50 km on highways between prominent cities, explicitly mentioning Bengaluru–Pune and Bengaluru–Mysuru among examples.
+Policy source: https://www.nitiforstates.gov.in/public-assets/Policy/policy_files/Karnataka%20Clean%20Mobility%20Policy%2C%202025-30.pdf (section 4.3.1, page 18).
 
-Official policy: https://www.nitiforstates.gov.in/public-assets/Policy/policy_files/Karnataka%20Clean%20Mobility%20Policy%2C%202025-30.pdf
+The national response of 2 December 2025 also states that no comprehensive highway-readiness assessment had been carried out by the Government at that time and that corridor-wise charging data were not centrally available. This supports investigating the evidence gap but does not prove no private or academic assessments exist.
 
-This is a policy intention and research benchmark, not evidence that the 50 km spacing has been achieved. It provides an observable planning question: where do existing public charging facilities lie relative to selected intercity corridors and the stated policy spacing?
+## 4. Dataset strategy: primary source plus selective supplementation
 
-### Official district-wise charger evidence exists
+| Research variable | Primary source | Supplement / cross-check | Use and limitation |
+|---|---|---|---|
+| Public charging-station locations and attributes | BEE public charging inventory, snapshot labelled 26 Oct 2025 | Ministry of Heavy Industries / MoPNG location-wise annexure for four Bengaluru corridors; public CPO directory/app where verifiable | Use BEE as statewide base inventory; use corridor annexure to validate or add specific OMC records after deduplication. Do not merge counts blindly. Validate public access, commissioning and snapshot date. |
+| Highway alignment and route distance | OpenStreetMap / Geofabrik road network | Official NH/expressway alignment/chainage sources if accessible | Use routed network distances and exact Karnataka segments; preserve source and route class. OSM is a community map, not an official road register. |
+| Classified traffic volume / traffic intensity | IHMCL ATCC traffic survey records, if accessible | NHAI/MoRTH traffic census or toll-plaza count data with clear location, date and vehicle classes | Required only for traffic-weighted priority or demand-proxy claims. IHMCL confirms ATCC surveys capture vehicle classes, but a downloadable corridor-level dataset has not yet been verified. If unavailable, keep the analysis accessibility-based. |
+| EV adoption context | VAHAN registrations at the actual available RTO/month/fuel/vehicle-class level | Official MoRTH / parliamentary tables | Context only. RTO registrations are not route-level trips or corridor EV demand. Do not spatially allocate registrations to highway segments without a defensible model. |
+| Policy benchmark | Karnataka Clean Mobility Policy 2025–30 | Government replies / implementation updates | Compare network gaps against the policy's 50 km statement; do not assume implementation. |
+| Roadside facilities / settlements / service nodes | OSM POIs and mapped amenities | Official wayside-amenity / fuel-station records if available | Add only when they are needed for candidate-site screening; record data completeness and do not assume every mapped POI offers land or grid access. |
+| Usable range / connector compatibility | Credible vehicle/OEM specifications for selected vehicle classes; charger standards in BEE/CPO data | Technical standards and independent validation | Use transparent scenarios by vehicle class. Do not use one universal EV range. |
 
-A Karnataka Legislative Council reply (LCQ-732, 21 February 2024) includes district-wise public EV charging station and connector counts.
+## 5. Data integration rules
 
-Official reply: https://kla.kar.nic.in/council/Replies/unstarred/21022024/usq732%2821022024%29.pdf#page=7
+1. Select one primary dataset for each variable.
+2. Add another dataset only when it supplies a required missing field, independently validates a value, or covers a clearly identified gap.
+3. Before joining, check definition, snapshot date, unit of observation, geography, coordinate reference system, identifier and licence.
+4. Deduplicate charging records using operator, station/site name, coordinates, address and other available identifiers. Preserve a source-lineage field and flag unresolved conflicts; do not silently overwrite.
+5. Snap charging sites to the relevant road network using a documented tolerance and manual review of borderline cases. A nearest-road spatial join alone can attach a station to the wrong carriageway, service road or parallel highway.
+6. Restrict corridor analysis to the Karnataka segment unless a cross-state comparison is explicitly justified.
+7. Use RTO EV registrations as contextual adoption information only. They do not identify origin-destination travel, highway traffic or charger demand.
+8. Use traffic counts only when the count location, survey period and vehicle classes reasonably match the corridor segments. Do not combine incompatible annual/daily counts or vehicle classes.
+9. Choose a transparent common analysis date / period. Where source snapshots differ, document the mismatch and run a sensitivity check or use only records that meet the chosen date rule.
 
-This is a historical snapshot and stations must not be confused with connectors. The figures require reconciliation with newer BEE inventory records.
+## 6. Proposed analysis
 
-### Statewide EV registration dataset exists
+Core analysis (can remain valid without operator session logs):
+- Clean and reconcile station location records.
+- Separate site, station/EVSE, connector and charging-point counts.
+- Identify public-access and commissioned status only where evidenced.
+- Map charging locations to selected Karnataka highway segments.
+- Calculate road-network gaps and station access distances.
+- Compare available fast-charger power and connector compatibility.
+- Test coverage under reasonable usable-range scenarios for selected vehicle classes.
+- Identify underserved road segments and shortlist candidate zones.
+- Compare findings to the Karnataka 50 km policy statement as a benchmark.
 
-Dataful's VAHAN-derived Karnataka dataset catalogue describes 84,829 monthly/year/RTO/manufacturer/fuel records covering 2014–2026, updated 2 December 2026.
+Conditional extension:
+- If compatible IHMCL/NHAI traffic counts are obtained, add traffic-weighted segment priorities.
+- If a CPO shares charging sessions / energy / status data, assess utilisation or reliability for those participating sites only.
+- If official land and utility-capacity data are obtained, extend candidate-zone screening to practical site feasibility.
 
-Catalogue: https://dataful.in/datasets/21121/
+## 7. Out of scope unless evidence becomes available
 
-It is an aggregated RTO-level data source and includes multiple hybrid/electric fuel labels. Actual file inspection and careful vehicle-technology classification are required.
+- Statewide urban charging accessibility and ward-level charger equity.
+- Actual charging demand, queues, waiting times, utilisation, uptime, revenue or profitability.
+- Grid hosting capacity, feeder loading or transformer constraints.
+- Land acquisition cost and commercial investment returns.
+- EV origin-destination demand inferred from RTO registrations alone.
 
-## 3. Proposed analytical architecture
+## 8. Key research caveats
 
-### Layer A — Statewide inventory and adoption
-- Map charging sites and connectors from the national inventory across Karnataka.
-- Aggregate or compare EV registrations at the actual available RTO/district level only after crosswalking administrative geographies.
-- Compare station/connector supply, charger power mix and adoption by district/RTO, with clear caveats.
-- Use district comparisons as descriptive or explanatory analysis, not as direct proof of unmet charging demand.
+- The 2 Dec 2025 parliamentary list is OMC-specific, not a complete public/private inventory.
+- The BEE list is labelled as a 26 Oct 2025 snapshot; later catalogue or access dates do not make station observations current.
+- Installed, commissioned, publicly accessible and operational are different statuses.
+- Station, EVSE, connector and charging-gun counts are not interchangeable.
+- Vehicle range varies by model, vehicle class, load, terrain, speed, temperature, battery age and reserve requirements.
+- OSM completeness and coordinate quality must be checked before routing.
+- The Karnataka policy's 50 km statement is a policy benchmark, not evidence that spacing has been implemented or a universal range guarantee.
+- Traffic data access remains unresolved. The core study must not depend on obtaining confidential operational data.
 
-### Layer B — Urban accessibility
-- Select major cities/urban clusters based on defensible data coverage and EV adoption.
-- Examine road-network access to compatible public charging facilities.
-- Compare accessibility across urban nodes.
-- Retain Greater Bengaluru as a detailed sub-case because the GBA ward boundary and contextual spatial datasets have already been identified.
-- Do not infer ward-level EV ownership from RTO-level registrations.
+## 9. Working title
 
-### Layer C — Intercity route and corridor connectivity
-- Select major intercity corridors using official highway/network data and policy relevance.
-- Map charger locations to road-network distances, not straight-line buffers alone.
-- Calculate gaps between usable compatible fast-charging sites along corridors, subject to verifying public access, charger type, operational status and power.
-- Test the 50 km Karnataka policy spacing as a benchmark, while identifying whether the policy wording refers to route distance, station spacing or an implementation plan in the original context.
-- Separate corridor availability from real travel demand; without OD or traffic/charging-session data, label results as network coverage/accessibility rather than observed demand.
+**GIS-Based Assessment of Public EV Fast-Charging Coverage and Priority Locations Along Selected Highway Corridors in Karnataka**
 
-## 4. Why vehicle range is relevant, but must be handled correctly
-
-An EV's usable trip range is model- and context-dependent. It can vary by vehicle category, battery capacity, load, speed, terrain, temperature, battery condition and charging access. Statewide research should therefore not assume one universal EV range.
-
-For corridor analysis, use scenario bands and vehicle-category segmentation where reliable technical data exist. A sensitivity analysis can compare route coverage under different usable-range assumptions. Do not claim every EV can cover the same distance or that nominal range alone establishes charging sufficiency.
-
-The study should also distinguish vehicle categories. Two-wheelers, three-wheelers, private cars, taxis, buses and goods vehicles have different range, charging-power, dwell-time and location requirements. Some use battery swapping rather than plug-in public charging.
-
-## 5. Proposed research question directions
-
-1. How is public EV charging infrastructure spatially distributed relative to EV adoption across Karnataka?
-2. To what extent do urban charging networks provide road-network accessibility across major Karnataka cities?
-3. How well does the existing public charging network support intercity corridor connectivity relative to Karnataka's stated 50 km fast-charging/battery-swapping policy intention?
-4. Which districts, urban nodes and corridor segments should be prioritised for additional public charging infrastructure under transparent accessibility and capacity criteria?
-
-The final question should be narrowed after literature review, actual file inspection and data-access feasibility.
-
-## 6. Key risks and controls
-
-| Risk | Required control |
-|---|---|
-| RTO boundaries do not align with revenue districts or municipal boundaries | Obtain official boundary crosswalk; aggregate only at a valid common geography |
-| Bengaluru district differs from GBA/Greater Bengaluru | Treat as separate units and state exact definition |
-| Station inventory includes outdated/inactive/private sites | Validate public-access flag, current status, operator directory and sample field audit |
-| Connector count confused with station count | Preserve separate site, station/EVSE and connector identifiers |
-| Statewide registration counts interpreted as actual charging demand | Treat as adoption context; seek OD/session/traffic data or transparent proxies |
-| Corridor range assumptions too generic | Segment by vehicle class and conduct range sensitivity scenarios |
-| Policy spacing presented as achieved | Use 50 km only as a policy benchmark and measure current gaps |
-| Different spatial resolutions merged | Maintain separate analysis layers and document aggregation rules |
-| Station utilisation claimed without sessions/meter data | Do not make this claim without CPO records |
-
-## 7. Next steps
-
-Batch 4 must test statewide availability and data access, including other ESCOMs in addition to BESCOM. Batch 5 must search statewide and corridor-based studies, not just Bengaluru. Batch 6 must decide whether the three-layer model can be supported with a common time period and consistent geography.
-
-**Scope recommendation:** Karnataka statewide primary study; major-city accessibility comparisons; Greater Bengaluru detailed urban sub-case; intercity corridor analysis. The final title, research gap and objectives remain open until the evidence supports them.
+This is a working title only. Retain or refine it after source-file validation and the literature-gap audit.
