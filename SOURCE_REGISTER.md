@@ -134,3 +134,18 @@ A core coverage/accessibility paper remains feasible without private operational
 | Open Charge Map API | https://www.openchargemap.org/develop/api | API has status fields for charging sites/equipment. | Secondary crowdsourced record. OCM FAQ says equipment status is not live; do not treat as real-time or uptime evidence. FAQ: https://community.openchargemap.org/t/frequently-asked-questions-faq/221. |
 
 See batches/operational-status-data-audit.md for interpretation rules and status-verification method.
+
+
+## ISA baseline operational-status evidence (checked 16 December 2026)
+
+| Source | URL | Evidence | Correct interpretation |
+|---|---|---|---|
+| CAG of India, Report No. 10 of 2026, FAME India Scheme performance audit | https://d1jmc0u14z2tmp.cloudfront.net/uploads/download_audit_report/2026/CAG-Report-no.-10-of-2026-English-06a7d48d05c4f65.94316820.pdf | Para 4.5.3 reports joint inspection of 104 charging stations/chargers during Feb–Jul 2023, with issues including chargers unpowered, removed, damaged, or staff unfamiliar with charging procedure. Para 6.3.2.3 reports EV Yatra did not show real-time charger status during the audited period. | Historical FAME audit evidence; not a present-day audit of the four selected highway corridors or all public CPOs. Audit scope covers Mar 2015–Mar 2024. |
+| CAG Report No. 10 of 2026, para 6.3.2.3 | Same as above | BEE replied in Apr 2024 that app features were not fully functional due to filtering/security protocols and CPO reporting was not mandatory then. The Ministry replied in Feb 2025 that Sep 2024 guidelines introduced non-confidential open API provisions and OMC stations had been onboarded. CAG acknowledged changes but said real-time information for all public chargers would still add value. | Preserve chronology; do not present the earlier gap as a confirmed current gap without re-testing. |
+| BEE PMU procurement specification, GeM Bid GEM/2024/B/5033458, dated 10 Jun 2024 | https://beeindia.gov.in/en/file/7313/download | EV Yatra portal specification says it should share API/OCPI for real-time charger status, session-wise daily energy sales per charger, monthly metered energy and downtime incidences. | Specifies intended portal capability and required integration; does not prove current endpoint availability, data coverage, authentication rights or research access. |
+| BEE EV Yatra portal | https://evyatra.beeindia.gov.in/ | BEE official page links EV Yatra portal; BEE material describes API integration for CPO data. | Portal existence does not establish public access to all live status or historical operational fields. Test actual route/API, documentation, coverage and response timestamps. |
+
+Further sources:
+- CAG charging-infrastructure findings: Report No. 10 of 2026, paras 4.5.3, 6.3.2.3; printed pages 45 and 61.
+- BEE procurement spec: EV Yatra Portal, Website & Application, printed page 7.
+- Karnataka policy: section 4.3.1, printed page 18.
