@@ -6,7 +6,7 @@ Dedicated research workspace for the user's MBA case study on whether public EV 
 ## Provisional research direction
 Assess reported installation/commissioning status, seek timestamped current-availability evidence where accessible, measure road-network charging coverage along selected Karnataka highway corridors, identify underserved stretches and screen priority locations for additional facilities. Candidate corridors include Karnataka sections of Bengaluru–Pune (NH-48), Bengaluru–Hyderabad (NH-44), Bengaluru–Mysuru (NH-275) and Bengaluru–Chennai Expressway, subject to data completeness and route relevance. This is not a statewide urban charging study.
 
-The final title, study boundary and research question are not fixed. They must be selected only after verifying data coverage, temporal consistency, academic literature and the course rubric.
+The ISA baseline is fixed in `viva/isa-baseline.md`. Further research may refine evidence and data feasibility, but the agent must not silently change the ISA title, central question, objectives or core scope.
 
 ## Research principles
 1. Start from a real, evidenced problem, not an algorithm.
