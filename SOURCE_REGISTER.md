@@ -183,3 +183,16 @@ Primary publisher/government links are embedded in the batch-05 deliverable.
 - Analytical design, variable-to-source/method/output mapping, corridor screening gates, route-network workflow, vehicle-range scenario rules, candidate-zone screening and core/conditional model comparison are documented in methodology/batch-06-analytical-design-feasibility.md.
 - No raw BEE file or OSM PBF was downloaded or inspected in this batch. No raw row counts, missingness, duplicates, coordinate/CRS quality, route connectivity, snapping rate or final corridor subset are claimed.
 - Raw-file and GIS execution remain deferred to the outstanding Batch 1/2 validation gates. The core spatial design is feasible in principle; actual route-level results remain unverified.
+
+
+## Batch 7 — Problem, objectives and hypotheses (checked 16 December 2026)
+
+| Source | Canonical URL | Verified use in Batch 7 | Status / limitation |
+|---|---|---|---|
+| Government of Karnataka, Karnataka Clean Mobility Policy 2025–30, §4.3.1 | https://www.nitiforstates.gov.in/public-assets/Policy/policy_files/Karnataka%20Clean%20Mobility%20Policy%2C%202025-30.pdf | Policy says fast charging/battery swapping infrastructure will be provided every 50 km on highways between prominent cities, explicitly naming Bengaluru–Pune and Bengaluru–Mysuru. | Policy intention, not implementation evidence or a universal engineering threshold. Official policy copy surfaced through NITI for States. |
+| BEE / Ministry of Power EV charging page | https://www.beeindia.gov.in/show_content.php?lang=1&level=2&lid=67&ls_id=345 | Current official page lists the EV Public Charging Stations data snapshot dated 26 October 2025 and charging-infrastructure guidelines. | Page-level verification only; raw BEE inventory PDF still not downloaded/parsed. |
+| MHI / PIB, Lok Sabha answer, PRID 2197548 | https://www.pib.gov.in/PressReleasePage.aspx?PRID=2197548 | Source for 2 December 2025 OMC-specific corridor records and the distinction between installed and commissioned. | OMC-only records; not the complete public/private market or current live status. |
+| CAG of India, Report No. 10 of 2026 | https://d1jmc0u14z2tmp.cloudfront.net/uploads/download_audit_report/2026/CAG-Report-no.-10-of-2026-English-06a7d48d05c4f65.94316820.pdf | Historical audit context for why implementation and availability status should not be inferred from directory listing. | Audit inspection period and scope are historical; not a current corridor-wide sample. |
+| Ministry of Power, EV Charging Infrastructure Guidelines 2024 | https://www.powermin.gov.in/static/uploads/2025/07/0778e46ab2a12de26bf3d9f2239db9c1.pdf | Regulatory/technical context for public charging infrastructure and reporting. | Guidelines do not prove that specific station records are current or accessible. |
+
+Batch 7 deliverable: viva/batch-07-problem-objectives-hypotheses.md. The locked ISA baseline was read and left unchanged. Hypotheses are conditional propositions; no result is claimed before raw inventory and route validation.
