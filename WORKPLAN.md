@@ -12,13 +12,13 @@ The hourly research agent must complete exactly one substantial, self-contained 
 - Deliverables: `batches/batch-01-core-datasets-audit.md`, `batches/batch-01-acquisition-validation.md`, `data_dictionary/batch-01-core-dataset-dictionary.md`.
 
 ## Batch 2 — Spatial and contextual datasets
-- [x] Identify GBA 369-ward boundaries for Bengaluru urban sub-analysis; record notification and resource metadata.
-- [x] Identify WorldPop 2025 100m population raster, CRS, cell semantics and CC BY 4.0 terms.
-- [x] Identify OSM/Geofabrik statewide road-network acquisition routes and ODbL obligations.
-- [x] Identify BDA RMP 2031 land-use resources for Bengaluru sub-analysis.
-- [ ] Extend spatial inventory to Karnataka district boundaries, district-level population, statewide land use/settlements and intercity highway corridors.
-- [ ] Obtain and validate raw KML/GeoTIFF/PBF/PDF and statewide district/corridor layers before empirical analysis.
-- Deliverable: batches/batch-02-spatial-contextual-data.md; statewide extension required.
+- [x] Identify OSM/Geofabrik road-network acquisition routes and ODbL obligations.
+- [x] Identify WorldPop 2025 100m population raster metadata (optional contextual layer).
+- [x] Identify GBA ward boundary metadata (no longer part of the core highway study).
+- [ ] Identify/validate the selected National Highway and expressway segments within Karnataka.
+- [ ] Obtain and validate raw road network and spatial charger data; check coordinate reference systems, network continuity and station-to-route snapping.
+- [ ] Add roadside amenities/settlements or land-use layers only when they are needed for candidate-site screening and the source is compatible.
+- Deliverable: batches/batch-02-spatial-contextual-data.md; corridor GIS validation remains outstanding.
 
 ## Batch 3 — EV charging system operations and data model
 - [x] Explain site/station/EVSE/connector/session/CPO/CSMS/eMSP/utility entities and operational flow.
@@ -30,23 +30,26 @@ The hourly research agent must complete exactly one substantial, self-contained 
 - Deliverables: batches/batch-03-charging-operations-data-model.md, data_dictionary/batch-03-operational-data-field-matrix.md.
 
 ## Batch 4 — Operational data-access feasibility
-- Identify formal data-access routes to BEE/Central Nodal Agency, Karnataka State Nodal Agency/BESCOM, other ESCOMs and relevant CPOs across Karnataka.
-- Verify current rules and distinguish final rules from drafts.
-- Investigate statewide public APIs/feeds and whether station, annual energy-sales or session records can be obtained by district/corridor.
-- Prepare draft but unsent data requests; identify privacy constraints and fallback observations.
+- Focus on public-data access for the selected Karnataka highway corridors.
+- Verify BEE/CNA inventory access, EV Yatra/public CPO directories, corridor-wise OMC annexures and Karnataka policy sources.
+- Investigate IHMCL/NHAI ATCC or toll-plaza traffic-count access for the corridor segments; treat access as uncertain until a downloadable file or formal public release is verified.
+- Prepare draft but unsent, field-specific data requests only where the missing field is material to the analysis.
+- Define a fallback core design that remains valid without proprietary utilisation/session data.
 
 ## Batch 5 — Academic literature and research-gap audit
-- Review peer-reviewed work on EV charging spatial planning, accessibility/equity, demand, utilisation, reliability, queues, grid integration, intercity travel corridors and location-allocation, prioritising India/Karnataka and comparable state-level studies.
+- Review peer-reviewed work on highway/intercity EV charging coverage, range anxiety, corridor accessibility, fast-charging location-allocation, traffic-weighted siting and Indian highway charging policy, prioritising Karnataka and comparable corridors.
 - Compare methods, geography, periods, datasets, findings and limitations.
 - Produce annotated bibliography and evidence-backed gap assessment; do not claim novelty without evidence.
 
 ## Batch 6 — Analytical design and feasibility
-- Map research questions to data, units, methods and outputs for a Karnataka-wide primary design.
-- Distinguish district/RTO-level EV adoption, city-level charging demand nodes, and highway/intercity corridor accessibility; do not merge incompatible spatial units without a defensible allocation model.
-- Define variables, geography, study period, operational definitions and sensitivity tests.
-- Recommend core public-data design and conditional operator-data extension.
-- Retain Greater Bengaluru as a detailed urban sub-case only where the ward-level data justify it.
-- Identify ecological fallacy, spatial mismatch, boundary changes, selection bias and missing operational data risks.
+- Design a corridor-level GIS/network study for selected highway segments within Karnataka.
+- Use BEE as the main charging inventory and the 2 Dec 2025 parliamentary corridor annexure as a complementary OMC source/cross-check; deduplicate before combining.
+- Use OSM/official road geometry for route-network distances and station-to-corridor access; verify route alignment and station snapping.
+- Use IHMCL/NHAI classified traffic volume only if the actual corridor/time/vehicle-class data are accessible and comparable. If unavailable, do not label the siting model traffic-demand-optimised.
+- Use VAHAN RTO registrations as state/RTO adoption context only, not direct corridor demand. Add other datasets only to fill a clearly defined missing variable and only where geography, time period and definitions match.
+- Apply the Karnataka 50 km policy statement as a policy benchmark, not evidence of implementation.
+- Define usable-range scenarios by vehicle class only where credible specifications are available.
+- Identify temporal mismatch, OSM completeness, private/public access ambiguity, coordinate error and data-source overlap risks.
 
 ## Batch 7 — Problem statement, objectives and hypotheses
 - Develop evidence-backed problem statement, measurable objectives and defensible hypotheses.
@@ -57,6 +60,15 @@ The hourly research agent must complete exactly one substantial, self-contained 
 - Assemble title, problem statement, objectives, gap, conceptual framework, methodology, datasets, analyses, limitations, contribution and references.
 - Produce slide outline and likely faculty cross-questions.
 - Audit every objective against data, method and output.
+
+## Data integration protocol
+- Choose one primary source per variable wherever possible.
+- Add a secondary source only to cross-check or fill a specific missing field; do not append overlapping station inventories without record-level reconciliation.
+- Before joining, compare publisher definition, snapshot date, geography, unit of observation, coordinate quality, identifiers and licence.
+- Keep source lineage for every final station record; retain conflicting values rather than silently overwriting them.
+- Use RTO registrations only as contextual adoption evidence unless route-level travel data are actually present.
+- Traffic counts are required only for a traffic-weighted demand/siting claim. Without compatible traffic data, describe the model as spatial coverage/accessibility-based.
+- Do not estimate charger utilisation, charging sessions, waiting time or profitability from station locations, traffic counts or EV registrations.
 
 ## Completion log
 - [x] Batch 1 — Core datasets (catalogue/portal audit completed; raw-file inspection explicitly deferred)
