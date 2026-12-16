@@ -107,3 +107,17 @@ Conditional extension:
 Suggested subtitle: *A study of charging status and route coverage on selected highway corridors.*
 
 Use this title only if the study obtains point-in-time status evidence from EV Yatra/CPO platforms or a documented field-check sample. If no site-level status can be collected, revise the title to: **Beyond Installation: Assessing EV Charging Coverage on Selected Karnataka Highways.**
+
+
+## CAG and EV Yatra operational status evidence added for ISA baseline
+
+The CAG Report No. 10 of 2026 documents historical evidence relevant to the difference between installed and usable charging infrastructure:
+- Joint physical inspection of 104 FAME-related charging stations/chargers during February–July 2023 found issues such as chargers not powered, removed, damaged, or staff not familiar with the charging procedure (para 4.5.3).
+- The audit found EV Yatra did not display real-time station status during the period examined (para 6.3.2.3).
+- BEE's April 2024 reply described app functionality limitations and a lack of mandatory reporting at that time. The Ministry's February 2025 reply said revised September 2024 guidelines provided non-confidential open APIs and OMC charging stations had been onboarded. The CAG acknowledged the revisions but stated that real-time information for all public charging stations would still add value.
+
+This is historical audit evidence, not a current sample of the selected corridors. Current API availability and station-level status coverage must be tested. The BEE PMU procurement specification dated 10 June 2024 describes API/OCPI fields intended to include real-time charger status, session-wise daily energy sales, monthly metered energy and downtime. Specification does not establish current research access.
+
+Primary sources:
+- CAG Report No. 10 of 2026: https://d1jmc0u14z2tmp.cloudfront.net/uploads/download_audit_report/2026/CAG-Report-no.-10-of-2026-English-06a7d48d05c4f65.94316820.pdf
+- BEE EV Yatra PMU specification: https://beeindia.gov.in/en/file/7313/download
