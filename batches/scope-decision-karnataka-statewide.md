@@ -5,6 +5,10 @@
 
 ## 1. Working scope
 
+**Preferred plain-language working title:** *Beyond Installation: Are EV Chargers Available on Karnataka's Highways?*
+
+Suggested academic subtitle: *A study of charging status and route coverage on selected highway corridors.*
+
 Study the **spatial coverage, road-network accessibility and priority gaps in public EV fast-charging infrastructure along selected major highway corridors within Karnataka**.
 
 The main unit of analysis is a highway segment / candidate charging location, not an entire district or the state-wide urban charging market.
@@ -60,7 +64,9 @@ The national response of 2 December 2025 also states that no comprehensive highw
 Core analysis (can remain valid without operator session logs):
 - Clean and reconcile station location records.
 - Separate site, station/EVSE, connector and charging-point counts.
-- Identify public-access and commissioned status only where evidenced.
+- Classify each record as listed, installed, commissioned/operationalised, app-reported available/unavailable at a timestamp, or field-verified at a timestamp. Do not merge these into one binary “working” field.
+- Use the 1 March 2026 MHI state-level OMC aggregate (2,400 installed; 2,039 operational) as state context only; it cannot be assigned to individual highway locations.
+- Seek point-in-time status from EV Yatra or individual CPO platforms and record observation timestamps; use a field-verification sample if feasible.
 - Map charging locations to selected Karnataka highway segments.
 - Calculate road-network gaps and station access distances.
 - Compare available fast-charger power and connector compatibility.
@@ -70,13 +76,13 @@ Core analysis (can remain valid without operator session logs):
 
 Conditional extension:
 - If compatible IHMCL/NHAI traffic counts are obtained, add traffic-weighted segment priorities.
-- If a CPO shares charging sessions / energy / status data, assess utilisation or reliability for those participating sites only.
+- If a CPO shares charging sessions / energy / repeated status logs, assess utilisation or longitudinal reliability for those participating sites only. A one-time app status or field visit is a spot check, not uptime.
 - If official land and utility-capacity data are obtained, extend candidate-zone screening to practical site feasibility.
 
 ## 7. Out of scope unless evidence becomes available
 
 - Statewide urban charging accessibility and ward-level charger equity.
-- Actual charging demand, queues, waiting times, utilisation, uptime, revenue or profitability.
+- Historical uptime/reliability, actual charging demand, queues, waiting times, utilisation, revenue or profitability.
 - Grid hosting capacity, feeder loading or transformer constraints.
 - Land acquisition cost and commercial investment returns.
 - EV origin-destination demand inferred from RTO registrations alone.
@@ -85,7 +91,9 @@ Conditional extension:
 
 - The 2 Dec 2025 parliamentary list is OMC-specific, not a complete public/private inventory.
 - The BEE list is labelled as a 26 Oct 2025 snapshot; later catalogue or access dates do not make station observations current.
-- Installed, commissioned, publicly accessible and operational are different statuses.
+- Listed, installed, commissioned, operationalised, app-reported available, field-verified working and reliable over time are different statuses.
+- The MHI 27 Mar 2026 OMC data report Karnataka aggregate totals of 2,400 installed over five years and 2,039 operational as at 1 Mar 2026. This does not disclose which 361-count difference records are non-operational or why, and it is not a full all-CPO or corridor-level dataset. Source: https://www.pib.gov.in/PressReleasePage.aspx?PRID=2246042
+- EV Yatra is described as showing real-time availability to users, but researcher access to a bulk API or historical status archive is not yet verified. OCM's equipment status is explicitly not live.
 - Station, EVSE, connector and charging-gun counts are not interchangeable.
 - Vehicle range varies by model, vehicle class, load, terrain, speed, temperature, battery age and reserve requirements.
 - OSM completeness and coordinate quality must be checked before routing.
@@ -94,6 +102,8 @@ Conditional extension:
 
 ## 9. Working title
 
-**GIS-Based Assessment of Public EV Fast-Charging Coverage and Priority Locations Along Selected Highway Corridors in Karnataka**
+**Beyond Installation: Are EV Chargers Available on Karnataka's Highways?**
 
-This is a working title only. Retain or refine it after source-file validation and the literature-gap audit.
+Suggested subtitle: *A study of charging status and route coverage on selected highway corridors.*
+
+Use this title only if the study obtains point-in-time status evidence from EV Yatra/CPO platforms or a documented field-check sample. If no site-level status can be collected, revise the title to: **Beyond Installation: Assessing EV Charging Coverage on Selected Karnataka Highways.**
