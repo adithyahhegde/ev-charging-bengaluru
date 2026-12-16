@@ -1,10 +1,10 @@
-# Karnataka EV Charging Infrastructure Research
+# Highway EV Charging Infrastructure Research — Karnataka
 
 ## Purpose
-Dedicated research workspace for the user's MBA project on public EV charging infrastructure across Karnataka. Bengaluru is retained as a major urban node within the statewide study, not as the sole geography. This repository is separate from the previous NYC taxi capacity-planning research.
+Dedicated research workspace for the user's MBA project assessing public EV fast-charging coverage and priority locations along selected major highway corridors in Karnataka. This repository is separate from the previous NYC taxi capacity-planning research.
 
 ## Provisional research direction
-Assess the spatial adequacy and corridor connectivity of public EV charging infrastructure across Karnataka relative to EV adoption, population, road accessibility, urban demand nodes and intercity travel routes. Examine actual station utilisation and reliability only if operator records become accessible. Greater Bengaluru may be treated as a major urban sub-case.
+Assess the spatial coverage and road-network accessibility of public EV fast-charging infrastructure along selected Karnataka highway corridors, identify underserved stretches, and screen priority locations for additional facilities. Candidate corridors include Karnataka sections of Bengaluru–Pune (NH-48), Bengaluru–Hyderabad (NH-44), Bengaluru–Mysuru (NH-275) and Bengaluru–Chennai Expressway, subject to data completeness and route relevance. This is not a statewide urban charging study.
 
 The final title, study boundary and research question are not fixed. They must be selected only after verifying data coverage, temporal consistency, academic literature and the course rubric.
 
@@ -12,8 +12,10 @@ The final title, study boundary and research question are not fixed. They must b
 1. Start from a real, evidenced problem, not an algorithm.
 2. Separate observed data from estimates, proxies and assumptions.
 3. Do not claim station utilisation, uptime, queueing, revenue, profitability or grid capacity without the corresponding operational records.
-4. Treat EV registrations by RTO as RTO-level evidence, not ward- or district-level ownership unless the registration geography actually supports that aggregation.
-5. Use Karnataka-wide district/RTO and road-corridor analysis as the primary frame. Use GBA's 369-ward boundary only for a detailed Bengaluru urban sub-analysis, after reconciling boundary dates and administrative changes.
+4. Treat EV registrations by RTO as RTO-level context only; do not use them as direct corridor traffic or route demand.
+5. Restrict the main spatial analysis to selected highway segments inside Karnataka; do not analyse entire interstate routes unless the research explicitly requires a cross-state comparison.
+6. Combine datasets only when their definitions, time periods, geographic units and identifiers are compatible. Use secondary datasets to fill specific missing fields or cross-check records, not to force joins.
+7. Use road-network distance rather than straight-line distance for corridor accessibility. Preserve separate fields for site, station, EVSE and connector.
 6. Prefer primary government sources and peer-reviewed literature; use commercial/third-party datasets for cross-checking only.
 7. Record exact dataset version, extraction date, time range, geography, variables, file format, licence, limitations and reproducible acquisition steps.
 8. Do not upload personal data, API keys, credentials or non-public operator records to this repository.
@@ -33,4 +35,4 @@ The viva evaluates:
 - `viva/`: problem statement, objectives, methodology and presentation outline.
 
 ## Current status
-The provisional scope has been expanded from Greater Bengaluru-only to Karnataka-wide. The statewide design is not yet final; Batch 4–6 must establish district/corridor data feasibility and literature fit. Initial source leads have been identified, but files must be downloaded and inspected before describing them as usable datasets. See the workplan for the next batches.
+The working scope is selected major highway corridors within Karnataka. Four Bengaluru-linked corridors are candidates, not a fixed final sample. Final corridor selection and candidate-location modelling depend on raw-file validation, route coverage and data compatibility. See the scope decision and workplan.
