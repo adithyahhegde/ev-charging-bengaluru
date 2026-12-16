@@ -102,3 +102,24 @@ def inspect_csv(path, key_columns=None):
 ```
 
 This code is a starting validation utility, not a substitute for checking TOTAL rows, source-specific definitions or temporal revisions.
+
+
+## Re-attempted raw-file validation — 16 December 2026
+
+This run repeated acquisition attempts for the earliest open Batch 1 gate. It did **not** complete raw-file inspection.
+
+### BEE public charging inventory
+- Re-opened the official BEE E-Mobility page. It was reachable and its footer showed “Last Updated On December 04, 2026”.
+- The page still identifies the available public charging-station file as “EV Public Charging Stations Data till 26th October 2025”, PDF, 7.4 MB. The page does not expose a stable direct PDF URL in the rendered research interface.
+- A direct runtime HTTP request to the BEE host failed before HTTP response with DNS resolution error: Temporary failure in name resolution. No PDF bytes were obtained; no checksum, page count, table extraction, row count, field list, coordinates, missingness or duplicate statistics can be reported.
+- The newer page-modification date is not a newer inventory snapshot. Keep the inventory reference date as 26 October 2025.
+
+### Other Batch 1 source checks
+- Dataful's Karnataka VAHAN dataset page is currently discoverable and still exposes catalogue metadata (1,094,886 rows, 10 columns, 2014–2026, last updated 2 December 2026) and a ten-field preview. The actual CSV/Parquet/XLSX payload was not obtained; all raw-row checks remain outstanding.
+- CEA's official EVCS/PCI archive currently exposes monthly report entries through June 2026 on the separate EV Power Consumption Report page. This is archive-level evidence only. No report file was downloaded or parsed, so month completeness, table schema, Karnataka/BESCOM row presence and revisions remain unverified.
+- OpenCity's BESCOM resource metadata exposes a CSV resource (356 bytes; resource updated 25 November 2025) with headers/columns shown as 2022-23, 2021-22 and 2020-21. The direct resource URL could not be opened by the browser; the runtime has no DNS access. The 356-byte catalogue size is metadata, not proof of inspected CSV contents.
+
+### Reproducible blocker and decision
+The public web research interface can render catalogue pages and their metadata, but the execution container cannot resolve external hosts and the BEE/CEA/Dataful resource controls do not yield a stable downloadable payload through the available interface. This is an access-layer blocker, not evidence that the files do not exist.
+
+**No raw dataset is marked inspected.** Batch 1's raw-file acceptance criterion remains unchecked. The defensible fallback is to retain the existing source-specific acquisition recipes and obtain the actual files through a browser-enabled local environment or user-provided uploads, then calculate SHA-256 and run the checks above. Do not substitute third-party parsed station counts for BEE raw validation.
