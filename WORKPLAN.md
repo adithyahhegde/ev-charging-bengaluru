@@ -59,9 +59,12 @@ The research agent must complete exactly one substantial, self-contained batch p
 - Deliverable: methodology/batch-06-analytical-design-feasibility.md.
 
 ## Batch 7 — Problem statement, objectives and hypotheses
-- Develop evidence-backed problem statement, measurable objectives and defensible hypotheses.
-- Explain significance and delimitations.
-- Align to the viva rubric.
+- [x] Preserve the locked ISA problem statement, title, central question, objectives and candidate scope.
+- [x] Operationalise all four objectives with variables, methods and outputs.
+- [x] Define conditional, measurable hypotheses/propositions and rules against unsupported inference.
+- [x] Explain significance, delimitations and evidence-dependent feasibility gates.
+- [x] Align the deliverable to all four viva rubric components.
+- Deliverable: viva/batch-07-problem-objectives-hypotheses.md.
 
 ## Batch 8 — Viva-ready research design package
 - Assemble title, problem statement, objectives, gap, conceptual framework, methodology, datasets, analyses, limitations, contribution and references.
@@ -93,7 +96,7 @@ The research agent must complete exactly one substantial, self-contained batch p
 - [x] Batch 4 — Data access feasibility (public source audit, operational-status limitations, permission-based data fields and fallback design completed; no operator feed obtained)
 - [x] Batch 5 — Literature and gap (targeted audit complete; final-paper systematic search QA remains)
 - [x] Batch 6 — Analytical design and feasibility specification complete; no raw spatial analysis claimed. See methodology/batch-06-analytical-design-feasibility.md.
-- [ ] Batch 7 — Problem and objectives
+- [x] Batch 7 — Problem, objectives and hypotheses completed; see viva/batch-07-problem-objectives-hypotheses.md.
 - [ ] Batch 8 — Viva-ready package
 
 ## Rules
