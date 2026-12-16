@@ -47,14 +47,16 @@ The research agent must complete exactly one substantial, self-contained batch p
 - Produce annotated bibliography and evidence-backed gap assessment; do not claim novelty without evidence.
 
 ## Batch 6 — Analytical design and feasibility
-- Design a corridor-level GIS/network study for selected highway segments within Karnataka.
-- Use BEE as the main charging inventory and the 2 Dec 2025 parliamentary corridor annexure as a complementary OMC source/cross-check; deduplicate before combining.
-- Use OSM/official road geometry for route-network distances and station-to-corridor access; verify route alignment and station snapping.
-- Use IHMCL/NHAI classified traffic volume only if the actual corridor/time/vehicle-class data are accessible and comparable. If unavailable, do not label the siting model traffic-demand-optimised.
-- Use VAHAN RTO registrations as state/RTO adoption context only, not direct corridor demand. Add other datasets only to fill a clearly defined missing variable and only where geography, time period and definitions match.
-- Apply the Karnataka 50 km policy statement as a policy benchmark, not evidence of implementation.
-- Define usable-range scenarios by vehicle class only where credible specifications are available.
-- Identify temporal mismatch, OSM completeness, private/public access ambiguity, coordinate error and data-source overlap risks.
+- [x] Specify units, eligibility rules and source-to-variable-to-method-to-output mapping.
+- [x] Define BEE-primary / MHI-OMC-supplement integration, source lineage, duplicate matching and conflict handling.
+- [x] Define corridor screening gates; final sample remains conditional on raw route and station validation.
+- [x] Specify directed OSM/official road-network workflow, station access, snapping, map-matching, chainage and gap metrics.
+- [x] Define vehicle-model compatibility and lower/base/higher usable-range scenario protocol without inventing final values.
+- [x] Define policy benchmark comparison and transparent candidate-zone marginal coverage screening.
+- [x] Compare core spatial model with conditional traffic-weighted extension and identify the additional EV-share/OD evidence needed for a demand claim.
+- [x] Document feasibility gates, limitations, data fallbacks and implementation sequence.
+- [ ] Execute raw-file route alignment, network topology and station snapping validation — deferred to outstanding Batch 1/2 raw-data validation; no raw files inspected in this batch.
+- Deliverable: methodology/batch-06-analytical-design-feasibility.md.
 
 ## Batch 7 — Problem statement, objectives and hypotheses
 - Develop evidence-backed problem statement, measurable objectives and defensible hypotheses.
@@ -90,7 +92,8 @@ The research agent must complete exactly one substantial, self-contained batch p
 - [x] Batch 3 — Charging operations data model
 - [x] Batch 4 — Data access feasibility (public source audit, operational-status limitations, permission-based data fields and fallback design completed; no operator feed obtained)
 - [x] Batch 5 — Literature and gap (targeted audit complete; final-paper systematic search QA remains)
-- [ ] Batch 6 — Analytical design
+- [x] Batch 6 — Analytical design and feasibility specification complete; no raw spatial analysis claimed. See methodology/batch-06-analytical-design-feasibility.md.
+- [x] Batch 6 — Analytical design specification complete; raw GIS execution remains deferred to Batch 1/2 raw-file validation.
 - [ ] Batch 7 — Problem and objectives
 - [ ] Batch 8 — Viva-ready package
 
