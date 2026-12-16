@@ -213,3 +213,14 @@ Batch 7 deliverable: viva/batch-07-problem-objectives-hypotheses.md. The locked 
 - These updates are contextual source refreshes only. None replaces the BEE primary inventory or validates raw station rows, corridor route alignment, current station status or traffic counts.
 - The 2026 PM E-DRIVE approvals and BHEL dashboard totals must not be added to BEE or MHI counts without record-level reconciliation of definitions, dates, geography and observation units.
 - Batch 8 viva-ready package: `viva/batch-08-viva-ready-research-package.md`.
+
+
+## Batch 1 raw-file re-attempt (16 December 2026)
+
+- BEE E-Mobility page rechecked on 16 December 2026; page footer says last updated 4 December 2026, but the listed station file remains the 7.4 MB PDF snapshot dated 26 October 2025. The rendered page did not expose a stable direct PDF URL. Runtime HTTP retrieval failed at DNS resolution; the PDF was not downloaded or inspected.
+- Dataful VAHAN catalogue still exposes 1,094,886 rows, 10 columns, 2014–2026 and a 2 December 2026 catalogue update, but the raw payload was not retrieved.
+- CEA EVCS/PCI archive currently lists reports through June 2026 on its EV Power Consumption Report page. Archive listing only; no report file parsed.
+- OpenCity BESCOM resource metadata identifies a 356-byte CSV resource updated 25 November 2025 with year columns 2022-23, 2021-22 and 2020-21. Direct CSV retrieval failed in the available browser/runtime; metadata size is not treated as raw-file inspection.
+- Raw-file acceptance remains open for Batch 1. No row counts, null rates, duplicate counts, coordinate/CRS statistics, checksums or exact Karnataka corridor subsets are claimed.
+
+Current links rechecked: BEE https://www.beeindia.gov.in/show_content.php?lang=1&level=2&lid=67&ls_id=345 ; Dataful https://dataful.in/datasets/20379/ ; CEA https://cea.nic.in/reports/dashboardView?headingId=107&lang=en&subHeadingId=1003&subSubHeadingId=10104&title=EV+Power+Consumption+Report ; BESCOM resource https://newdata.opencity.in/dataset/aab2a915-a070-4a7d-9f0f-c51f9ea5d14f/resource/78235264-59f1-4015-b55b-7c226a315e20/download/8cb4af72-c462-4a93-84b7-6fa48098b6cc.csv .
