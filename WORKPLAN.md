@@ -67,9 +67,11 @@ The research agent must complete exactly one substantial, self-contained batch p
 - Deliverable: viva/batch-07-problem-objectives-hypotheses.md.
 
 ## Batch 8 — Viva-ready research design package
-- Assemble title, problem statement, objectives, gap, conceptual framework, methodology, datasets, analyses, limitations, contribution and references.
-- Produce slide outline and likely faculty cross-questions.
-- Audit every objective against data, method and output.
+- [x] Assemble title, problem statement, objectives, gap, conceptual framework, methodology, datasets, analyses, limitations, contribution and references.
+- [x] Produce six-slide outline and likely faculty cross-questions.
+- [x] Audit every objective against data, method and output.
+- [x] Preserve ISA baseline and explicitly separate design completion from outstanding empirical validation.
+- Deliverable: `viva/batch-08-viva-ready-research-package.md`.
 
 ## Data integration protocol
 - Choose one primary source per variable wherever possible.
@@ -97,7 +99,7 @@ The research agent must complete exactly one substantial, self-contained batch p
 - [x] Batch 5 — Literature and gap (targeted audit complete; final-paper systematic search QA remains)
 - [x] Batch 6 — Analytical design and feasibility specification complete; no raw spatial analysis claimed. See methodology/batch-06-analytical-design-feasibility.md.
 - [x] Batch 7 — Problem, objectives and hypotheses completed; see viva/batch-07-problem-objectives-hypotheses.md.
-- [ ] Batch 8 — Viva-ready package
+- [x] Batch 8 — Viva-ready research design package assembled; raw BEE/OSM validation and full systematic-literature QA remain open gates. See `viva/batch-08-viva-ready-research-package.md`.
 
 ## Rules
 - Use current web research for changing facts; cite canonical URLs, publisher, dates and access dates.
