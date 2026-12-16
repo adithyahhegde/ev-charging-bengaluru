@@ -30,11 +30,13 @@ The hourly research agent must complete exactly one substantial, self-contained 
 - Deliverables: batches/batch-03-charging-operations-data-model.md, data_dictionary/batch-03-operational-data-field-matrix.md.
 
 ## Batch 4 — Operational data-access feasibility
-- Focus on public-data access for the selected Karnataka highway corridors.
-- Verify BEE/CNA inventory access, EV Yatra/public CPO directories, corridor-wise OMC annexures and Karnataka policy sources.
-- Investigate IHMCL/NHAI ATCC or toll-plaza traffic-count access for the corridor segments; treat access as uncertain until a downloadable file or formal public release is verified.
-- Prepare draft but unsent, field-specific data requests only where the missing field is material to the analysis.
-- Define a fallback core design that remains valid without proprietary utilisation/session data.
+- Verify point-level status and current availability access through EV Yatra/BEE and participating CPO apps/APIs; determine whether snapshots can be exported with timestamps.
+- Distinguish the MHI state-level OMC installed/operationalised counts (1 Mar 2026) from point-level corridor records (2 Dec 2025); no site-level uptime dataset is currently verified.
+- Investigate OCPP/OCPI status, session, meter and fault records only as an optional operator-data request; technical capability is not proof of access.
+- Verify BEE/CNA inventory access, corridor-wise OMC annexures and relevant Karnataka policy sources.
+- Investigate IHMCL/NHAI ATCC or toll-plaza traffic-count access for selected corridor segments; treat access as uncertain until a downloadable file or formal public release is verified.
+- Prepare precise, unsent requests only where the missing field is material; define a spot-check fallback if live status cannot be exported.
+- Do not call a one-time available/unavailable observation “uptime” or “reliability”.
 
 ## Batch 4 deliverable
 - `batches/batch-04-operational-data-access-feasibility.md` — source-by-source status evidence, CAG audit findings, unsent data request, feasibility matrix and public-data fallback.
@@ -87,7 +89,7 @@ The hourly research agent must complete exactly one substantial, self-contained 
 - Use current web research for changing facts; cite canonical URLs, publisher, dates and access dates.
 - Prefer official portals, standards and peer-reviewed literature.
 - Do not commit large raw files, restricted data, PII, credentials or secrets.
-- Never claim station utilisation, uptime, queues, revenue, profitability, feeder capacity or transformer loading without corresponding records.
+- Never claim station utilisation, historical uptime/reliability, queues, revenue, profitability, feeder capacity or transformer loading without corresponding records. A state-level OMC operationalised count does not provide station-level status.
 - Treat RTO registrations as RTO-level, not ward-level.
 - Do not open PRs, contact organisations, submit forms or incur costs.
 - Commit only to `main` in adithyahhegde/ev-charging-bengaluru. This is now the dedicated project repository.
