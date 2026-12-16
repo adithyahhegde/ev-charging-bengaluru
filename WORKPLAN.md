@@ -93,7 +93,6 @@ The research agent must complete exactly one substantial, self-contained batch p
 - [x] Batch 4 — Data access feasibility (public source audit, operational-status limitations, permission-based data fields and fallback design completed; no operator feed obtained)
 - [x] Batch 5 — Literature and gap (targeted audit complete; final-paper systematic search QA remains)
 - [x] Batch 6 — Analytical design and feasibility specification complete; no raw spatial analysis claimed. See methodology/batch-06-analytical-design-feasibility.md.
-- [x] Batch 6 — Analytical design specification complete; raw GIS execution remains deferred to Batch 1/2 raw-file validation.
 - [ ] Batch 7 — Problem and objectives
 - [ ] Batch 8 — Viva-ready package
 
