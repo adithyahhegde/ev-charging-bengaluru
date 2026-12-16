@@ -1,6 +1,6 @@
 # Workplan: Complete research batches
 
-The hourly research agent must complete exactly one substantial, self-contained batch per run. Do not split completed work into tiny updates or repeat a completed batch. Read this file and the batch log first. Select the earliest unchecked batch, complete its acceptance criteria, save results and commit. If a source is inaccessible, record the attempt and blocker, classify the gap, and finish using verifiable alternatives. Never invent access or data.
+The research agent must complete exactly one substantial, self-contained batch per run. Do not split completed work into tiny updates or repeat a completed batch. Read this file and the batch log first. Select the earliest unchecked batch, complete its acceptance criteria, save results and commit. If a source is inaccessible, record the attempt and blocker, classify the gap, and finish using verifiable alternatives. Never invent access or data.
 
 ## Batch 1 — Core dataset acquisition and inspection
 - [x] Verify official/public charging inventory source and date/format.
@@ -74,6 +74,13 @@ The hourly research agent must complete exactly one substantial, self-contained 
 - Use RTO registrations only as contextual adoption evidence unless route-level travel data are actually present.
 - Traffic counts are required only for a traffic-weighted demand/siting claim. Without compatible traffic data, describe the model as spatial coverage/accessibility-based.
 - Do not estimate charger utilisation, charging sessions, waiting time or profitability from station locations, traffic counts or EV registrations.
+
+## ISA baseline lock
+- Approved ISA title: **Are Karnataka's Highways Ready for Electric Cars?**
+- Subtitle: *Assessing public charging availability and route coverage on selected corridors.*
+- Approved scope: passenger-car public fast-charging access on candidate Karnataka sections of NH-48, NH-44, NH-275 and Bengaluru–Chennai Expressway, subject to raw-data corridor screening.
+- Approved ISA central question, problem statement, objectives, literature gap, design, data sources and techniques are documented in `viva/isa-baseline.md`.
+- The ISA baseline is final for the current presentation. Continue the remaining data validation, literature, access and analytical tasks. Do not silently rewrite the ISA title, question, objectives or core scope. If new evidence requires a material revision, document a separate proposed amendment and explain the evidence; do not alter `viva/isa-baseline.md` without the user's instruction.
 
 ## Completion log
 - [x] Batch 1 — Core datasets (catalogue/portal audit completed; raw-file inspection explicitly deferred)
