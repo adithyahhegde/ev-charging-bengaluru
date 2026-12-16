@@ -1,4 +1,4 @@
-# Beyond Installation: EV Charger Availability on Karnataka Highways
+# Are Karnataka's Highways Ready for Electric Cars?
 
 ## Purpose
 Dedicated research workspace for the user's MBA case study on whether public EV fast-charging stations listed along selected Karnataka highway corridors are commissioned, reported available and accessible to drivers. This repository is separate from the previous NYC taxi capacity-planning research.
@@ -35,4 +35,4 @@ The viva evaluates:
 - `viva/`: problem statement, objectives, methodology and presentation outline.
 
 ## Current status
-The working scope is selected major highway corridors within Karnataka. The preferred plain-language title is “Beyond Installation: Are EV Chargers Available on Karnataka's Highways?” Four Bengaluru-linked corridors are candidates, not a fixed final sample. A new status audit found OMC aggregate operationalised counts and corridor-level installed/commissioned records, but no verified site-level historical uptime dataset. See batches/operational-status-data-audit.md. The final sample depends on raw-file validation and the ability to verify point-in-time status.
+The ISA working title is **Are Karnataka's Highways Ready for Electric Cars?** The subtitle is *Assessing public charging availability and route coverage on selected corridors.* The scope is passenger-car public fast charging on candidate Karnataka sections of NH-48, NH-44, NH-275 and Bengaluru–Chennai Expressway. Final corridor selection depends on raw-file validation. The ISA baseline is fixed in `viva/isa-baseline.md`; the agent continues the remaining research tasks.
