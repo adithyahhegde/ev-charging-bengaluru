@@ -36,6 +36,9 @@ The hourly research agent must complete exactly one substantial, self-contained 
 - Prepare draft but unsent, field-specific data requests only where the missing field is material to the analysis.
 - Define a fallback core design that remains valid without proprietary utilisation/session data.
 
+## Batch 4 deliverable
+- `batches/batch-04-operational-data-access-feasibility.md` — source-by-source status evidence, CAG audit findings, unsent data request, feasibility matrix and public-data fallback.
+
 ## Batch 5 — Academic literature and research-gap audit
 - Review peer-reviewed work on highway/intercity EV charging coverage, range anxiety, corridor accessibility, fast-charging location-allocation, traffic-weighted siting and Indian highway charging policy, prioritising Karnataka and comparable corridors.
 - Compare methods, geography, periods, datasets, findings and limitations.
@@ -74,7 +77,7 @@ The hourly research agent must complete exactly one substantial, self-contained 
 - [x] Batch 1 — Core datasets (catalogue/portal audit completed; raw-file inspection explicitly deferred)
 - [x] Batch 2 — Spatial/contextual data (source and metadata feasibility completed; raw GIS validation outstanding)
 - [x] Batch 3 — Charging operations data model
-- [ ] Batch 4 — Data access feasibility
+- [x] Batch 4 — Data access feasibility (public source audit, operational-status limitations, permission-based data fields and fallback design completed; no operator feed obtained)
 - [ ] Batch 5 — Literature and gap
 - [ ] Batch 6 — Analytical design
 - [ ] Batch 7 — Problem and objectives
