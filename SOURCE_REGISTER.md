@@ -163,3 +163,23 @@ Key verified additions:
 - ISA baseline unchanged. Full database searching, citation chaining and some subscription full-text checks remain for final paper quality assurance.
 
 Primary publisher/government links are embedded in the batch-05 deliverable.
+
+
+## Batch 6 — Analytical-design sources (checked 16 December 2026)
+
+| Source | Canonical URL | Verified content | Intended use / limitation |
+|---|---|---|---|
+| Ministry of Power, Government of India. (17 Sep 2024). EV Charging Infrastructure Guidelines 2024 | https://www.powermin.gov.in/static/uploads/2025/07/0778e46ab2a12de26bf3d9f2239db9c1.pdf | Final guidelines apply to public, semi-public and private charging infrastructure, including highways and expressways; include national deployment guidance. | Use to define policy/technical context and document fast-charging eligibility. Do not merge its different spacing provisions into Karnataka's separate 50 km policy benchmark. |
+| Geofabrik India OSM extract | https://download.geofabrik.de/asia/india/index.html | Public India PBF listed at approximately 1.6 GB; extract catalogue is updated frequently. | Source lead only. No raw PBF downloaded or inspected in Batch 6; route connectivity, class, completeness and station snapping remain unverified. |
+| OpenStreetMap Foundation — Copyright and License | https://www.openstreetmap.org/copyright | OSM data is licensed under ODbL; attribution is required and database share-alike obligations may apply. | Preserve extract date and attribution; assess obligations before distributing derived databases. |
+| MoRTH / Lok Sabha, Unstarred Question 3336 annexure (20 Mar 2025) | https://sansad.in/getFile/loksabhaquestions/annex/184/AU3336_w2BCT4.pdf?source=pqals | Government annexure lists examples of passenger-car models, published ranges, charging protocols and charging times, including CCS-II examples. | Secondary compilation for discovery only; cross-check model/variant, current range, connector and DC power with OEM source before scenario use. |
+| Hyundai Motor India — CRETA Electric specifications | https://www.hyundai.com/in/en/find-a-car/creta-electric/specification | Official specifications distinguish battery variants, MIDC range and CCS2 charging standard. | Example of an OEM source structure; not a real-world highway usable-range guarantee. No final vehicle scenario set selected yet. |
+| IHMCL — Traffic Survey / ATCC | https://ihmcl.co.in/traffic-survey-page/ | Describes automatic traffic counter/classifier survey programme and vehicle-class counting. | Confirms programme capability, not public availability of a corridor-matched raw dataset. Traffic-weighted extension remains conditional. |
+| MHI / PIB, Lok Sabha Unstarred Question 396 (2 Dec 2025) | https://www.pib.gov.in/PressReleasePage.aspx?PRID=2197548 | OMC-specific installed/commissioned counts and location-wise corridor annexure for four Bengaluru-linked corridors. | Primary corridor supplement/cross-check; not a complete public/private inventory or live status feed. |
+| Karnataka Clean Mobility Policy 2025–30, §4.3.1 | https://peak-files.estonetech.in/peak-data-files/Karnataka%20Clean%20Mobility%20Policy%202025.pdf | States policy intention for fast charging/battery swapping every 50 km on highways between prominent cities. | Policy benchmark only; not proof of implementation or universal engineering/range threshold. |
+
+## Batch 6 source and validation status
+- Web source checks: 16 December 2026.
+- Analytical design, variable-to-source/method/output mapping, corridor screening gates, route-network workflow, vehicle-range scenario rules, candidate-zone screening and core/conditional model comparison are documented in methodology/batch-06-analytical-design-feasibility.md.
+- No raw BEE file or OSM PBF was downloaded or inspected in this batch. No raw row counts, missingness, duplicates, coordinate/CRS quality, route connectivity, snapping rate or final corridor subset are claimed.
+- Raw-file and GIS execution remain deferred to the outstanding Batch 1/2 validation gates. The core spatial design is feasible in principle; actual route-level results remain unverified.
