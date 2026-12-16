@@ -63,3 +63,23 @@ All source checks: 16 Dec 2026. See batches/batch-02-spatial-contextual-data.md 
 - Technical/data-model review completed.
 - No Bengaluru CPO-specific protocol version, CSMS retention policy, API credentials, historical operational feed or data-sharing permission has been verified.
 - Detailed system entities, field-level schema, metrics, availability classifications and research implications are documented in batches/batch-03-charging-operations-data-model.md and data_dictionary/batch-03-operational-data-field-matrix.md.
+
+
+## Karnataka-wide scope evidence (checked 16 December 2026)
+
+| Source | Canonical URL | Evidence relevant to statewide design | Caveats |
+|---|---|---|---|
+| Government of India, MoRTH, Lok Sabha Starred Question 68, answered 4 Dec 2025 | https://sansad.in/getFile/loksabhaquestions/annex/186/AS68_pClC3j.pdf?source=pqals#page=2 | Official year-wise registered EV totals for Karnataka and Bengaluru district: 2023 152,313 vs 91,128; 2024 177,646 vs 100,150; 2025 through 27 Nov 169,704 vs 91,693. | This table is EV registrations in the named geography; Bengaluru district is not the same as Greater Bengaluru. Registered vehicles are not necessarily active vehicles or public-charging users. |
+| Karnataka Clean Mobility Policy 2025–30, Government Order CI 117 SPI 2024(e), 11 Feb 2025; gazette 12 Feb 2025 | https://www.nitiforstates.gov.in/public-assets/Policy/policy_files/Karnataka%20Clean%20Mobility%20Policy%2C%202025-30.pdf | Statewide clean mobility strategy; identifies BESCOM as State Nodal Agency; section 4.3.1 says fast charging/battery swapping infrastructure is to be provided every 50 km on highways between prominent cities, naming Bengaluru–Pune and Bengaluru–Mysuru among examples. | Policy intention is not proof that the 50 km target has been implemented. The policy's own introductory station totals are not perfectly consistent across passages; do not use these totals without resolving definitions/reference dates. |
+| Karnataka Legislative Council reply, LCQ-732, 21 Feb 2024, Annexure 3 | https://kla.kar.nic.in/council/Replies/unstarred/21022024/usq732%2821022024%29.pdf#page=7 | Includes a district-wise Karnataka public charging-station and connector count table, plus RTO/vehicle category registration tables elsewhere in the same document. | Dated snapshot; distinguish stations from connectors; historical geography/definition. The reply also contains an older State Nodal Agency statement that must be reconciled with the 2025 policy naming BESCOM. |
+| Karnataka VAHAN-derived registration dataset, Dataful | https://dataful.in/datasets/21121/ | 84,829 records, 10 columns, monthly/year/RTO/manufacturer/fuel classification; catalogue states 2014–2026 and updated 2 Dec 2026. | Aggregated dataset metadata and schema lead; actual raw-file inspection outstanding. "Electric and Hybrid" classification includes multiple fuel labels; isolate BEV/PHEV/other technologies explicitly. |
+| MoRTH VAHAN public dashboard | https://www.analytics.parivahan.gov.in/analytics/publicdashboard/vahan?lang=en | State, RTO, vehicle maker, fuel/emission and vehicle category filters. | Extraction method, active vehicle definitions and reporting coverage need validation. |
+
+## Scope interpretation
+The statewide case is supported by official state-level EV registration totals, an older official district-wise charging-station/connectors table, a current state clean-mobility policy with intercity corridor intent, and an RTO/month VAHAN-derived dataset. This is a stronger basis for statewide research than the earlier Greater Bengaluru-only assumption.
+
+However:
+- Karnataka-wide scope does not prove actual intercity charging demand. Origin-destination/traffic/charging-session data or a transparent travel-demand proxy is needed.
+- EV vehicle range varies by vehicle category/model, battery size, load, terrain, speed, weather, degradation and charging availability. Do not assume every EV can or cannot traverse a corridor based on one nominal range.
+- District/RTO registration counts, point-level charger locations, city boundaries and highway-route geometry have different spatial units. Keep them analytically separate until a defensible network or areal aggregation is specified.
+- Statewide public infrastructure inventory can support distribution and accessibility analysis, but not actual utilisation or station profitability without operational records.
