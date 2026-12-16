@@ -100,13 +100,14 @@ Conditional extension:
 - The Karnataka policy's 50 km statement is a policy benchmark, not evidence that spacing has been implemented or a universal range guarantee.
 - Traffic data access remains unresolved. The core study must not depend on obtaining confidential operational data.
 
-## 9. Working title
+## 9. ISA working title
 
-**Beyond Installation: Are EV Chargers Available on Karnataka's Highways?**
+**Are Karnataka's Highways Ready for Electric Cars?**
 
-Suggested subtitle: *A study of charging status and route coverage on selected highway corridors.*
+Subtitle: *Assessing public charging availability and route coverage on selected corridors.*
 
-Use this title only if the study obtains point-in-time status evidence from EV Yatra/CPO platforms or a documented field-check sample. If no site-level status can be collected, revise the title to: **Beyond Installation: Assessing EV Charging Coverage on Selected Karnataka Highways.**
+This is the approved title for the ISA presentation. The complete ISA-facing problem statement, objectives, provisional research gap, methodology, sources and techniques are fixed in `viva/isa-baseline.md`. Later research may document a material reason for an amendment separately, but must not silently change the ISA baseline.
+
 
 
 ## CAG and EV Yatra operational status evidence added for ISA baseline
