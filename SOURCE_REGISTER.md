@@ -149,3 +149,17 @@ Further sources:
 - CAG charging-infrastructure findings: Report No. 10 of 2026, paras 4.5.3, 6.3.2.3; printed pages 45 and 61.
 - BEE procurement spec: EV Yatra Portal, Website & Application, printed page 7.
 - Karnataka policy: section 4.3.1, printed page 18.
+
+
+## Batch 5 literature and research-gap audit (16 December 2026)
+
+A targeted literature audit was completed. The detailed annotated synthesis, search scope/limits, candidate gap assessment and bibliography are in `literature/batch-05-literature-and-gap-audit.md`.
+
+Key verified additions:
+- Highway range-coverage and corridor placement are established internationally: Yılmaz & Yagmahan (2022), DOI 10.1002/er.7268; Skaloumpakas et al. (2022), DOI 10.3390/en15249445; Liu et al. (2022), DOI 10.3390/su14074213; Gulbahar et al. (2023), DOI 10.3390/su152416716; Zeng et al. (2024), DOI 10.1016/j.trc.2023.104459; Gönül et al. (2024), DOI 10.1016/j.rser.2024.114455; Jovanovic et al. (2026), DOI 10.1155/er/9945830.
+- Indian siting literature already includes urban GIS/MCDM and broader spatial deployment: Kalakanti & Rao (2022), Roy et al. (2025), Rashmitha et al. (online 2026 metadata to verify), Panwar & Sinha (2026); Kerala energy-justice work by Sajith & Aswani (2026).
+- Government corridor precedents include PSA zero-emission truck corridor work (2025) and RE-Charge Ready Reckoner (Oct 2026) for Chennai–Bengaluru / Solapur–Vijayapura. These concern freight, not the ISA's passenger-car scope.
+- Gap conclusion is provisional: no matching peer-reviewed empirical audit was identified in this targeted search that reconciles dated national and corridor-specific records for passenger-car public fast-charging route coverage on selected Karnataka highway segments. No global-first or algorithmic novelty claim is supported.
+- ISA baseline unchanged. Full database searching, citation chaining and some subscription full-text checks remain for final paper quality assurance.
+
+Primary publisher/government links are embedded in the batch-05 deliverable.
