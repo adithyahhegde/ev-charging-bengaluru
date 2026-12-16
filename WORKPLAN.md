@@ -83,6 +83,8 @@ The research agent must complete exactly one substantial, self-contained batch p
 - The ISA baseline is final for the current presentation. Continue the remaining data validation, literature, access and analytical tasks. Do not silently rewrite the ISA title, question, objectives or core scope. If new evidence requires a material revision, document a separate proposed amendment and explain the evidence; do not alter `viva/isa-baseline.md` without the user's instruction.
 
 ## Completion log
+
+- [x] Batch 5 — Targeted literature and research-gap audit completed; see `literature/batch-05-literature-and-gap-audit.md`. This is not yet a PRISMA-compliant systematic review; full database exports, citation chaining and remaining full-text checks are final-paper QA tasks.
 - [x] Batch 1 — Core datasets (catalogue/portal audit completed; raw-file inspection explicitly deferred)
 - [x] Batch 2 — Spatial/contextual data (source and metadata feasibility completed; raw GIS validation outstanding)
 - [x] Batch 3 — Charging operations data model
