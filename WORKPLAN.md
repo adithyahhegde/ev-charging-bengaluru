@@ -89,7 +89,7 @@ The research agent must complete exactly one substantial, self-contained batch p
 - [x] Batch 2 — Spatial/contextual data (source and metadata feasibility completed; raw GIS validation outstanding)
 - [x] Batch 3 — Charging operations data model
 - [x] Batch 4 — Data access feasibility (public source audit, operational-status limitations, permission-based data fields and fallback design completed; no operator feed obtained)
-- [ ] Batch 5 — Literature and gap
+- [x] Batch 5 — Literature and gap (targeted audit complete; final-paper systematic search QA remains)
 - [ ] Batch 6 — Analytical design
 - [ ] Batch 7 — Problem and objectives
 - [ ] Batch 8 — Viva-ready package
