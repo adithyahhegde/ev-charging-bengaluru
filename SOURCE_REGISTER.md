@@ -196,3 +196,20 @@ Primary publisher/government links are embedded in the batch-05 deliverable.
 | Ministry of Power, EV Charging Infrastructure Guidelines 2024 | https://www.powermin.gov.in/static/uploads/2025/07/0778e46ab2a12de26bf3d9f2239db9c1.pdf | Regulatory/technical context for public charging infrastructure and reporting. | Guidelines do not prove that specific station records are current or accessible. |
 
 Batch 7 deliverable: viva/batch-07-problem-objectives-hypotheses.md. The locked ISA baseline was read and left unchanged. Hypotheses are conditional propositions; no result is claimed before raw inventory and route validation.
+
+
+## Batch 8 — viva package source refresh (16 December 2026)
+
+| Source | Canonical URL | Newly checked information | Interpretation / limitation |
+|---|---|---|---|
+| Karnataka Clean Mobility Policy 2025–30, §4.3.1 | https://www.nitiforstates.gov.in/public-assets/Policy/policy_files/Karnataka%20Clean%20Mobility%20Policy%2C%202025-30.pdf | Official policy text reiterates the 50 km highway fast-charging/battery-swapping intention and names Bengaluru–Pune and Bengaluru–Mysuru. | Policy intention only; not evidence of implementation or a universal range/engineering standard. |
+| MHI / PIB, PRID 2246042, 27 Mar 2026 | https://www.pib.gov.in/PressReleasePage.aspx?PRID=2246042 | MHI says national-highway and Tier-2/Tier-3 EVPCS location data are not centrally maintained; OMC state/year installed and operationalised aggregates are reported separately. | Reinforces that statewide OMC totals cannot be allocated to selected corridors or treated as complete all-CPO inventory. |
+| MHI / PIB, PRID 2260199, 12 May 2026 | https://www.pib.gov.in/PressReleasePage.aspx?PRID=2260199 | Announcement of proposals involving 1,243 EV chargers in Karnataka with ₹123.26 crore approval under PM E-DRIVE. | Approval/proposal is not evidence of installation, commissioning or route-level location; do not add to existing station inventory. |
+| Lok Sabha answer / BHEL dashboard statement, 2026 | https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AS227_yiHHnC.pdf | Answer reports 6,805 Karnataka public charging stations in the BHEL dashboard as at 31 Mar 2026 and PM E-DRIVE approval for 1,571 chargers in Karnataka as at 22 Jul 2026. | Statewide/dashboard-level context only; definitions, unit of observation and corridor location must be checked before any comparison. Not a raw station file. |
+| BESCOM PM E-DRIVE portal | https://evkarnataka.bescom.org/EVPMCD/ | Current portal describes application, verification and station-data upload workflow for proposed public charging stations; page showed an application closing date of 17 Dec 2026. | Application portal, not an operational station inventory. Do not interpret applications or uploads as commissioned/working chargers. |
+| Karnataka Economic Survey 2025–26 (secondary hosted PDF) | https://data.opencity.in/dataset/699b7b8d-3813-4e44-8d70-cfdf1414ee85/resource/ee584e22-2c78-4a54-9054-74db776a9a53/download/economic_survey_2025-26_english_finalmpdf_1772796504.pdf | Search-indexed text states BESCOM installed 100 AC and 26 DC chargers at 70 locations within Greater Bengaluru and says a highway rollout plan had been initiated. | Urban BESCOM count is not a corridor inventory. Survey text is contextual and needs primary-document page verification before detailed citation in a final paper. |
+
+### Batch 8 evidence boundary
+- These updates are contextual source refreshes only. None replaces the BEE primary inventory or validates raw station rows, corridor route alignment, current station status or traffic counts.
+- The 2026 PM E-DRIVE approvals and BHEL dashboard totals must not be added to BEE or MHI counts without record-level reconciliation of definitions, dates, geography and observation units.
+- Batch 8 viva-ready package: `viva/batch-08-viva-ready-research-package.md`.
