@@ -8,17 +8,17 @@ The hourly research agent must complete exactly one substantial, self-contained 
 - [x] Verify CEA and BESCOM EV electricity-consumption sources.
 - [x] Inspect available source-page metadata/schema and document download blockers.
 - [x] Produce data dictionary, quality/feasibility report and reproducible acquisition instructions.
-- [ ] Full raw-file inspection (row-level missingness, duplicates, coordinates and exact Bengaluru subset) — deferred because stable resource URLs/files were not exposed through the accessible research interface; do not treat catalogue metadata as raw-file validation.
+- [ ] Full raw-file inspection (row-level missingness, duplicates, coordinates and exact Karnataka subset) — deferred because stable resource URLs/files were not exposed through the accessible research interface; do not treat catalogue metadata as raw-file validation.
 - Deliverables: `batches/batch-01-core-datasets-audit.md`, `batches/batch-01-acquisition-validation.md`, `data_dictionary/batch-01-core-dataset-dictionary.md`.
 
 ## Batch 2 — Spatial and contextual datasets
-- [x] Identify final GBA 369-ward KML and later name-change version; record official notification and resource metadata.
-- [x] Identify WorldPop 2025 100m raster, CRS, cell semantics and CC BY 4.0 terms.
-- [x] Identify OSM/Geofabrik road and POI acquisition routes and ODbL obligations.
-- [x] Identify BDA RMP 2031 planning-district land-use resources and licence limitation.
-- [x] Produce boundary reconciliation, join protocol, analysis feasibility and acquisition checklist.
-- [ ] Raw KML/GeoTIFF/PBF/PDF downloads and geometry/raster/network validation remain prerequisites before empirical analysis.
-- Deliverable: batches/batch-02-spatial-contextual-data.md.
+- [x] Identify GBA 369-ward boundaries for Bengaluru urban sub-analysis; record notification and resource metadata.
+- [x] Identify WorldPop 2025 100m population raster, CRS, cell semantics and CC BY 4.0 terms.
+- [x] Identify OSM/Geofabrik statewide road-network acquisition routes and ODbL obligations.
+- [x] Identify BDA RMP 2031 land-use resources for Bengaluru sub-analysis.
+- [ ] Extend spatial inventory to Karnataka district boundaries, district-level population, statewide land use/settlements and intercity highway corridors.
+- [ ] Obtain and validate raw KML/GeoTIFF/PBF/PDF and statewide district/corridor layers before empirical analysis.
+- Deliverable: batches/batch-02-spatial-contextual-data.md; statewide extension required.
 
 ## Batch 3 — EV charging system operations and data model
 - [x] Explain site/station/EVSE/connector/session/CPO/CSMS/eMSP/utility entities and operational flow.
@@ -30,19 +30,22 @@ The hourly research agent must complete exactly one substantial, self-contained 
 - Deliverables: batches/batch-03-charging-operations-data-model.md, data_dictionary/batch-03-operational-data-field-matrix.md.
 
 ## Batch 4 — Operational data-access feasibility
-- Identify formal data-access routes to BEE/Central Nodal Agency, Karnataka State Nodal Agency, BESCOM and relevant CPOs.
+- Identify formal data-access routes to BEE/Central Nodal Agency, Karnataka State Nodal Agency/BESCOM, other ESCOMs and relevant CPOs across Karnataka.
 - Verify current rules and distinguish final rules from drafts.
-- Prepare draft but unsent data requests; identify APIs, privacy constraints and fallback observations.
+- Investigate statewide public APIs/feeds and whether station, annual energy-sales or session records can be obtained by district/corridor.
+- Prepare draft but unsent data requests; identify privacy constraints and fallback observations.
 
 ## Batch 5 — Academic literature and research-gap audit
-- Review peer-reviewed work on EV charging spatial planning, accessibility/equity, demand, utilisation, reliability, queues, grid integration and location-allocation, prioritising India/Bengaluru.
+- Review peer-reviewed work on EV charging spatial planning, accessibility/equity, demand, utilisation, reliability, queues, grid integration, intercity travel corridors and location-allocation, prioritising India/Karnataka and comparable state-level studies.
 - Compare methods, geography, periods, datasets, findings and limitations.
 - Produce annotated bibliography and evidence-backed gap assessment; do not claim novelty without evidence.
 
 ## Batch 6 — Analytical design and feasibility
-- Map research questions to data, units, methods and outputs.
+- Map research questions to data, units, methods and outputs for a Karnataka-wide primary design.
+- Distinguish district/RTO-level EV adoption, city-level charging demand nodes, and highway/intercity corridor accessibility; do not merge incompatible spatial units without a defensible allocation model.
 - Define variables, geography, study period, operational definitions and sensitivity tests.
 - Recommend core public-data design and conditional operator-data extension.
+- Retain Greater Bengaluru as a detailed urban sub-case only where the ward-level data justify it.
 - Identify ecological fallacy, spatial mismatch, boundary changes, selection bias and missing operational data risks.
 
 ## Batch 7 — Problem statement, objectives and hypotheses
