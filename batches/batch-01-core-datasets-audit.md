@@ -108,3 +108,30 @@ The public-data foundation is **credible for a spatial supply and adoption analy
 - CEA, EV Power Consumption Report: https://cea.nic.in/reports/dashboardView?headingId=107&lang=en&subHeadingId=1003&subSubHeadingId=10104&title=EV+Power+Consumption+Report
 - CEA, Annual Report 2025–26: https://www.cea.nic.in/api/dashboardReports/download-pdf/en/f9a0e60c-b7b8-4f0b-97a2-cea144f3a4e9
 - OpenCity, BESCOM EV Consumption Data: https://www.data.opencity.in/dataset/bescom-ev-consumption-data
+
+
+## Raw-file inspection addendum — 17 December 2026
+
+The user supplied the actual BEE and MHI PDFs after the earlier acquisition attempts had failed. The source files were parsed and inspected; this addendum supersedes earlier statements in this report that those two PDFs had not been obtained.
+
+### BEE inventory: actual Karnataka extract
+- The BEE listing identifies the inventory snapshot as 26 October 2025. The supplied PDF contains 1,159 pages; its embedded creation metadata is 17 February 2026.
+- Karnataka section: PDF pages 304–594 inclusive; 8,228 table records extracted.
+- Actual extracted fields: 12 source fields plus `pdf_page` provenance.
+- Missingness: zero nulls in all 13 extracted columns.
+- Duplicate checks: 1,825 exact duplicate row copies across all 13 fields; a provisional CPO + normalized location + coordinate key gives 6,132 distinct keys with 437 repeated groups / 2,096 excess rows. This is not a unique site count.
+- Coordinate screen: 10 rows fall outside a broad Karnataka plausibility rectangle (lat 11–19, lon 73–79.5). Six have identical latitude/longitude values, two OLA records contain longitude values 7.543348 and 7.488000 (one repeated), and one BPCL CHELUR record is at 30.12, 96.12. All remain flagged rather than corrected.
+- Preliminary CCS-II / CCS / Combo / CHAdeMO connector screen: 737 raw rows / 506 provisional location keys. It must not be equated with 506 unique public fast-charging sites.
+- The PDF does not label the units for charger rating fields and does not declare a CRS.
+
+### MHI corridor annexure: actual extraction
+- The supplied 20-page Lok Sabha answer includes 236 location-wise OMC rows in annexure pages 3–20.
+- No coordinate or status fields are missing. Status totals are 149 Installed and 87 Commissioned.
+- Standardized corridor totals: NH-48 109; NH-44 64; NH-275 33; Bengaluru–Chennai Expressway 30. Their status totals reconcile exactly to the answer's summary table.
+- Six repeated operator/outlet/coordinate groups were flagged. The annexure includes locations outside Karnataka and is OMC-specific, not a complete public/private inventory.
+
+### Repository and licence boundary
+The source-specific licence for these exact PDFs was not stated on the BEE landing page or the parliamentary PDF. The public repository therefore does not mirror the PDFs or their row-level extracts. Provenance, hashes and non-row-level QA results are recorded in `data/README.md` and the source register. See also the Government Open Data Licence–India: https://data.gov.in/Godl .
+
+### Scope of completion
+The raw charging-inventory inspection criterion is now complete for the BEE Karnataka section and the MHI corridor annexure. VAHAN, CEA and BESCOM raw data are still uninspected. GIS validation is not complete: the BEE coordinates and MHI corridor records have not yet been clipped to a validated Karnataka boundary or snapped to a validated road network.
