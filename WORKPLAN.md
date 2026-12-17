@@ -8,7 +8,7 @@ The research agent must complete exactly one substantial, self-contained batch p
 - [x] Verify CEA and BESCOM EV electricity-consumption sources.
 - [x] Inspect available source-page metadata/schema and document download blockers.
 - [x] Produce data dictionary, quality/feasibility report and reproducible acquisition instructions.
-- [ ] Full raw-file inspection (row-level missingness, duplicates, coordinates and exact Karnataka subset) — deferred because stable resource URLs/files were not exposed through the accessible research interface; do not treat catalogue metadata as raw-file validation.
+- [x] Inspect the actual BEE PDF at row level for the Karnataka section and the MHI/Lok Sabha corridor annexure (missingness, duplicates, coordinates, status, extraction provenance and exact section pages). VAHAN/CEA/BESCOM remain catalogue-level only; see `batches/batch-01-acquisition-validation.md`.
 - Deliverables: `batches/batch-01-core-datasets-audit.md`, `batches/batch-01-acquisition-validation.md`, `data_dictionary/batch-01-core-dataset-dictionary.md`.
 
 ## Batch 2 — Spatial and contextual datasets
@@ -91,8 +91,10 @@ The research agent must complete exactly one substantial, self-contained batch p
 
 ## Completion log
 
+- [x] Batch 1 raw-file inspection — BEE Karnataka extract (8,228 table rows) and MHI corridor annexure (236 rows) inspected on 17 Dec 2026. Source licence and public-repository mirroring caveats are recorded in `data/README.md`.
+
 - [x] Batch 5 — Targeted literature and research-gap audit completed; see `literature/batch-05-literature-and-gap-audit.md`. This is not yet a PRISMA-compliant systematic review; full database exports, citation chaining and remaining full-text checks are final-paper QA tasks.
-- [x] Batch 1 — Core datasets (catalogue/portal audit completed; raw-file inspection explicitly deferred)
+- [x] Batch 1 — Core charging-inventory raw inspection completed for the uploaded BEE Karnataka subset and MHI corridor annexure; VAHAN/CEA/BESCOM remain catalogue-only. GIS validation remains in Batch 2.
 - [x] Batch 2 — Spatial/contextual data (source and metadata feasibility completed; raw GIS validation outstanding)
 - [x] Batch 3 — Charging operations data model
 - [x] Batch 4 — Data access feasibility (public source audit, operational-status limitations, permission-based data fields and fallback design completed; no operator feed obtained)
