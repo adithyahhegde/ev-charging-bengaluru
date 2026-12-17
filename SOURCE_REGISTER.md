@@ -224,3 +224,30 @@ Batch 7 deliverable: viva/batch-07-problem-objectives-hypotheses.md. The locked 
 - Raw-file acceptance remains open for Batch 1. No row counts, null rates, duplicate counts, coordinate/CRS statistics, checksums or exact Karnataka corridor subsets are claimed.
 
 Current links rechecked: BEE https://www.beeindia.gov.in/show_content.php?lang=1&level=2&lid=67&ls_id=345 ; Dataful https://dataful.in/datasets/20379/ ; CEA https://cea.nic.in/reports/dashboardView?headingId=107&lang=en&subHeadingId=1003&subSubHeadingId=10104&title=EV+Power+Consumption+Report ; BESCOM resource https://newdata.opencity.in/dataset/aab2a915-a070-4a7d-9f0f-c51f9ea5d14f/resource/78235264-59f1-4015-b55b-7c226a315e20/download/8cb4af72-c462-4a93-84b7-6fa48098b6cc.csv .
+
+
+## Batch 1 uploaded raw-file inspection — 17 December 2026
+
+### BEE / Ministry of Power public charging inventory — raw file inspected
+- Official listing: https://www.beeindia.gov.in/show_content.php?lang=1&level=2&lid=67&ls_id=345
+- Official snapshot label: 26 Oct 2025; supplied PDF 1,159 pages; BEE/Karnataka section pages 304–594 inclusive.
+- User-supplied PDF size: 7,942,286 bytes; SHA-256 `f519218fa96a04f57b3c56e919a8045133e7df1307a77710cca0076ab25b6882`.
+- Extracted Karnataka section: 8,228 table rows; 12 source columns + `pdf_page`; 0 missing values in extracted fields.
+- Duplicate diagnostics: 1,825 exact duplicate row copies across the 13 extracted fields; CPO + normalized location + coordinates produces 6,132 distinct provisional keys, 437 repeated groups and 2,096 excess rows. This is not a verified physical-site count.
+- Coordinate diagnostics: 10 rows fail broad Karnataka plausibility bounds. Six have latitude = longitude; two OLA entries have 7.x longitude values (one duplicated); one BPCL CHELUR record has 30.12, 96.12. Do not auto-correct.
+- Preliminary CCS-II/CCS/Combo/CHAdeMO screen: 737 records / 506 provisional location keys. This does not yet establish fast-charging rating, because rating units are not stated in the source table header.
+- CRS not explicitly declared. No licence for this exact PDF is shown on the listing page; verify before public redistribution.
+
+### MHI / Lok Sabha answer No. 396 — raw file inspected
+- Official source: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/186/AU396_LRFGM0.pdf?source=lsapps
+- Answer date: 2 Dec 2025; 20-page PDF; location-wise annexure pages 3–20.
+- User-supplied PDF size: 565,673 bytes; SHA-256 `ecc81787807b8aec22272509e74833dc9790e15b34d544b708657facd7accab7`.
+- Extracted annexure: 236 records; no missing coordinate or reported-status values. Totals: 149 Installed, 87 Commissioned.
+- Corridor/status reconciliation: NH-48 109 (60/49); NH-44 64 (41/23); NH-275 33 (22/11); Bengaluru–Chennai Expressway 30 (26/4), installed/commissioned respectively.
+- Six duplicate-review outlet groups. The corridor annexure is OMC-specific and includes locations outside Karnataka.
+- No CRS or source-specific reuse licence was stated in the PDF.
+
+### Reuse note
+The Government Open Data Licence–India (https://data.gov.in/Godl) supports redistribution of datasets offered under that licence with attribution. The exact BEE and parliamentary files reviewed here did not identify a source-specific licence. Accordingly, the public repository records links, hashes and QA results but does not mirror the PDFs or row-level extracts. This is a cautious repository decision; it does not imply the files are restricted.
+
+Other source files (VAHAN-derived registrations, CEA monthly reports and BESCOM aggregate consumption) remain at catalogue level and have not been row-level inspected.
