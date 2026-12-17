@@ -36,3 +36,9 @@ The viva evaluates:
 
 ## Current status
 The ISA working title is **Are Karnataka's Highways Ready for Electric Cars?** The subtitle is *Assessing public charging availability and route coverage on selected corridors.* The scope is passenger-car public fast charging on candidate Karnataka sections of NH-48, NH-44, NH-275 and Bengaluru–Chennai Expressway. Final corridor selection depends on raw-file validation. The ISA baseline is fixed in `viva/isa-baseline.md`; the agent continues the remaining research tasks.
+
+
+## Raw charging-inventory acquisition update (17 December 2026)
+The user supplied the BEE EV Public Charging Stations PDF and the MHI/Lok Sabha corridor annexure. Both were parsed and row-level quality-checked. The BEE Karnataka section yielded 8,228 table records; the MHI annexure yielded 236 corridor-wide OMC records. See `batches/batch-01-acquisition-validation.md`, `data/README.md` and `SOURCE_REGISTER.md` for hashes, schema, anomalies and limits. The ISA baseline is unchanged. The raw road network, route snapping and final corridor subset are still pending.
+
+The public GitHub repository does not mirror the original PDFs or row-level extracts in this run because source-specific reuse licensing was not explicit and the connected GitHub write interface does not support binary PDF uploads. Official source links and provenance are recorded in `data/README.md`.
